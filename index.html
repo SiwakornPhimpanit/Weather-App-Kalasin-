@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalasin Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🌤️ Kalasin Weather</h1>
+            <p>รายงานสภาพอากาศจังหวัดกาฬสินธุ์</p>
+        </header>
+
+        <div class="search-box">
+            <label for="district">เลือกอำเภอ</label>
+
+            <select id="district">
+                <option value="เมืองกาฬสินธุ์">อำเภอเมืองกาฬสินธุ์</option>
+                <option value="นามน">อำเภอนามน</option>
+                <option value="กมลาไสย">อำเภอกมลาไสย</option>
+                <option value="ร่องคำ">อำเภอร่องคำ</option>
+                <option value="กุฉินารายณ์">อำเภอกุฉินารายณ์</option>
+                <option value="เขาวง">อำเภอเขาวง</option>
+                <option value="ยางตลาด">อำเภอยางตลาด</option>
+                <option value="ห้วยเม็ก">อำเภอห้วยเม็ก</option>
+                <option value="สหัสขันธ์">อำเภอสหัสขันธ์</option>
+                <option value="คำม่วง">อำเภอคำม่วง</option>
+                <option value="ท่าคันโท">อำเภอท่าคันโท</option>
+                <option value="หนองกุงศรี">อำเภอหนองกุงศรี</option>
+                <option value="สมเด็จ">อำเภอสมเด็จ</option>
+                <option value="ห้วยผึ้ง">อำเภอห้วยผึ้ง</option>
+                <option value="สามชัย">อำเภอสามชัย</option>
+                <option value="นาคู">อำเภอนาคู</option>
+                <option value="ดอนจาน">อำเภอดอนจาน</option>
+                <option value="ฆ้องชัย">อำเภอฆ้องชัย</option>
+            </select>
+        </div>
+
+        <section class="weather-card">
+
+            <h2 id="location">อำเภอเมืองกาฬสินธุ์</h2>
+            <p>จังหวัดกาฬสินธุ์ ประเทศไทย</p>
+
+            <div id="weather-icon">🌤️</div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="description">กำลังโหลดข้อมูล...</p>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧 ความชื้น</span>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail">
+                    <span>💨 ความเร็วลม</span>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️ รู้สึกเหมือน</span>
+                    <h3 id="feels-like">--°C</h3>
+                </div>
+
+                <div class="detail">
+                    <span>🌧️ ปริมาณฝน</span>
+                    <h3 id="rain">-- mm</h3>
+                </div>
+
+            </div>
+
+            <button id="refresh-btn">
+                🔄 อัปเดตสภาพอากาศ
+            </button>
+
+            <p id="updated-time" aria-live="polite"></p>
+
+        </section>
+
+        <footer>
+            <p>Kalasin Weather Application</p>
+            <p>Weather Data by
+                <a href="https://open-meteo.com/" target="_blank" rel="noopener">
+                    Open-Meteo
+                </a>
+            </p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
